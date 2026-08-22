@@ -4,4 +4,4 @@ if (Num>0):
 elif (Num<0):
     print("Negative")
 else:
-    print(0)
+    print("Zero")
