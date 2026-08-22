@@ -1,0 +1,6 @@
+Int1=int(input())
+Int2=int(input())
+print(Int1+Int2)
+print(Int1-Int2)
+print(Int1*Int2)
+print(Int1//Int2)
